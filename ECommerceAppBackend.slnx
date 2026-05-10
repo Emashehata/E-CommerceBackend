@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/ApplicationCoreLayer/">
+    <Project Path="E Commerce.Domain/ECommerce.Domain.csproj" />
+    <Project Path="E Commerce.Services Abstraction/ECommerce.ServicesAbstraction.csproj" />
+    <Project Path="E Commerce.Services/E Commerce.Services.csproj" />
+  </Folder>
+  <Folder Name="/InfrastructureLayer/">
+    <Project Path="E Commerce.Persistence/ECommerce.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/PresentationLayer/">
+    <Project Path="E Commerce.Presentation/E Commerce.Presentation.csproj" />
+    <Project Path="ECommerce.Web/ECommerce.Web.csproj" />
+  </Folder>
+  <Project Path="E Commerce.Shared/ECommerce.Shared.csproj" />
+</Solution>
